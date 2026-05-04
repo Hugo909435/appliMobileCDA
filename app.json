@@ -24,6 +24,13 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "@react-native-community/datetimepicker",
+      [
+        "expo-location",
+        { "locationAlwaysAndWhenInUsePermission": "RocRocCar a besoin de votre position pour afficher la carte." }
+      ]
+    ]
   }
 }
